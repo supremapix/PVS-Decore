@@ -5,11 +5,13 @@ import EnhancedSEO from '../components/EnhancedSEO';
 import {SITE_URL} from '../data/site';
 import series from '../data/floorHistory.json';
 import laminado from '../data/floorLaminateHistory.json';
+import vinilico from '../data/floorVinylHistory.json';
 
 export const PVS_HISTORY_PATH=series.path;
 export const PVS_LAMINATE_HISTORY_PATH=laminado.path;
-export default function FloorHistory({chapter = 1}:{chapter?:1|2}){
- const data=chapter===2 ? laminado : series;
+export const PVS_VINYL_HISTORY_PATH=vinilico.path;
+export default function FloorHistory({chapter = 1}:{chapter?:1|2|3}){
+ const data=chapter===3 ? vinilico : chapter===2 ? laminado : series;
  const canonical=SITE_URL+data.path;
  const image=SITE_URL+data.image;
  const schema={
@@ -44,8 +46,10 @@ export default function FloorHistory({chapter = 1}:{chapter?:1|2}){
    </figure>
    <div className="max-w-3xl space-y-4 break-words leading-relaxed [&_h2]:mt-9 [&_h2]:text-2xl [&_h2]:font-semibold [&_ol]:list-decimal [&_ol]:space-y-2 [&_ol]:pl-6 [&_a]:font-semibold [&_a]:underline [&_a]:underline-offset-2" dangerouslySetInnerHTML={{__html:data.body}}/>
    <aside className="card mt-10">
-     <h2 className="text-2xl font-semibold">{chapter===1 ? 'Continue a série: a história do piso laminado' : 'Leia também o primeiro capítulo'}</h2>
-     <p className="mt-4"><Link className="underline" to={chapter===1 ? laminado.path : series.path}>{chapter===1 ? laminado.title : series.title}</Link></p>
+     <h2 className="text-2xl font-semibold">Outros capítulos da série</h2>
+     <ul className="mt-4 space-y-2">
+       {[series, laminado, vinilico].filter(item=>item.path!==data.path).map(item=><li key={item.path}><Link className="underline" to={item.path}>{item.title}</Link></li>)}
+     </ul>
    </aside>
    <aside className="card mt-10">
      <h2 className="text-2xl font-semibold">Conheça as linhas atuais da PVS</h2>
