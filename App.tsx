@@ -14,7 +14,7 @@ import GenericPage from './pages/GenericPage';
 import ContactPage from './pages/ContactPage';
 import SitemapPage from './pages/SitemapPage';
 import FactoryPage from './pages/FactoryPage';
-import FloorHistory, {PVS_HISTORY_PATH,PVS_LAMINATE_HISTORY_PATH,PVS_VINYL_HISTORY_PATH} from './pages/FloorHistory';
+import FloorHistory, {PVS_HISTORY_PATH,PVS_LAMINATE_HISTORY_PATH,PVS_VINYL_HISTORY_PATH,PVS_BASEBOARD_HISTORY_PATH} from './pages/FloorHistory';
 import FAQPage from './pages/FAQPage';
 import ScrollToTop from './components/ScrollToTop';
 
@@ -33,6 +33,7 @@ export function AnimatedRoutes() {
         <Route path={PVS_HISTORY_PATH} element={<FloorHistory />} />
         <Route path={PVS_LAMINATE_HISTORY_PATH} element={<FloorHistory chapter={2} />} />
         <Route path={PVS_VINYL_HISTORY_PATH} element={<FloorHistory chapter={3} />} />
+        <Route path={PVS_BASEBOARD_HISTORY_PATH} element={<FloorHistory chapter={4} />} />
         <Route path={PVS_ATENDIMENTO_PATH} element={<AtendimentoPage />} />
         <Route path="/nossos-produtos" element={<BrandsProducts />} />
         <Route path="/piso-laminado-direto-da-fabrica-sao-jose-dos-pinhais" element={<FactoryPage />} />
