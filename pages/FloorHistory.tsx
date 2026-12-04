@@ -6,12 +6,14 @@ import {SITE_URL} from '../data/site';
 import series from '../data/floorHistory.json';
 import laminado from '../data/floorLaminateHistory.json';
 import vinilico from '../data/floorVinylHistory.json';
+import rodape from '../data/floorBaseboardHistory.json';
 
 export const PVS_HISTORY_PATH=series.path;
 export const PVS_LAMINATE_HISTORY_PATH=laminado.path;
 export const PVS_VINYL_HISTORY_PATH=vinilico.path;
-export default function FloorHistory({chapter = 1}:{chapter?:1|2|3}){
- const data=chapter===3 ? vinilico : chapter===2 ? laminado : series;
+export const PVS_BASEBOARD_HISTORY_PATH=rodape.path;
+export default function FloorHistory({chapter = 1}:{chapter?:1|2|3|4}){
+ const data=chapter===4 ? rodape : chapter===3 ? vinilico : chapter===2 ? laminado : series;
  const canonical=SITE_URL+data.path;
  const image=SITE_URL+data.image;
  const schema={
@@ -48,7 +50,7 @@ export default function FloorHistory({chapter = 1}:{chapter?:1|2|3}){
    <aside className="card mt-10">
      <h2 className="text-2xl font-semibold">Outros capítulos da série</h2>
      <ul className="mt-4 space-y-2">
-       {[series, laminado, vinilico].filter(item=>item.path!==data.path).map(item=><li key={item.path}><Link className="underline" to={item.path}>{item.title}</Link></li>)}
+       {[series, laminado, vinilico, rodape].filter(item=>item.path!==data.path).map(item=><li key={item.path}><Link className="underline" to={item.path}>{item.title}</Link></li>)}
      </ul>
    </aside>
    <aside className="card mt-10">
