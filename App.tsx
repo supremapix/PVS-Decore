@@ -19,7 +19,7 @@ import FAQPage from './pages/FAQPage';
 import ScrollToTop from './components/ScrollToTop';
 
 import BrandsProducts from './pages/BrandsProducts';
-import {BlogIndex, PisoSobreCeramica, PVS_BLOG_PATH, PVS_FIRST_POST} from './pages/BlogPage';
+import {BlogIndex, PisoSobreCeramica, LaminadoOuVinilico, PVS_BLOG_PATH, PVS_FIRST_POST, PVS_SECOND_POST} from './pages/BlogPage';
 
 export function AnimatedRoutes() {
   const location = useLocation();
@@ -30,6 +30,7 @@ export function AnimatedRoutes() {
         <Route path="/" element={<Home />} /><Route path="/areas-atendidas" element={<AreasPage/>}/><Route path="/guia-de-pisos" element={<GuidePage/>}/>
         <Route path={PVS_BLOG_PATH} element={<BlogIndex />} />
         <Route path={PVS_FIRST_POST} element={<PisoSobreCeramica />} />
+        <Route path={PVS_SECOND_POST} element={<LaminadoOuVinilico />} />
         <Route path={PVS_HISTORY_PATH} element={<FloorHistory />} />
         <Route path={PVS_LAMINATE_HISTORY_PATH} element={<FloorHistory chapter={2} />} />
         <Route path={PVS_VINYL_HISTORY_PATH} element={<FloorHistory chapter={3} />} />
@@ -73,3 +74,4 @@ function App() {
 }
 
 export default App;
+
