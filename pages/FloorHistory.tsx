@@ -1,3 +1,4 @@
+import PvsHero from '../components/PvsHero';
 import React from 'react';
 import {Helmet} from 'react-helmet-async';
 import {Link} from 'react-router-dom';
@@ -36,16 +37,16 @@ export default function FloorHistory({chapter = 1}:{chapter?:1|2|3|4}){
    <script type="application/ld+json" id="pvs-history-article">{JSON.stringify(schema)}</script>
    <script type="application/ld+json" id="pvs-history-breadcrumbs">{JSON.stringify(breadcrumbs)}</script>
  </Helmet>
- <article className="shell section max-w-5xl">
-   <nav aria-label="Você está aqui" className="mb-5 flex flex-wrap gap-2"><Link className="underline" to="/">Início</Link><span aria-hidden="true">/</span><Link className="underline" to="/blog">Blog</Link></nav>
-   <p className="eyebrow">Série: história dos pisos · Capítulo {chapter}</p>
-   <h1 className="editorial-title mt-4 text-4xl md:text-6xl">{data.title}</h1>
-   <p className="mt-4 text-sm">PVS Decore · <time dateTime={data.date}>{data.humanDate}</time></p>
-   <p className="mb-7 mt-4 max-w-3xl text-lg">{data.description}</p>
-   <figure className="mb-8">
-     <img className="block h-auto w-full rounded-2xl" src={data.image} alt={data.alt} width={data.width} height={data.height} fetchPriority="high" decoding="async"/>
-     <figcaption className="mt-2 text-sm">{data.caption}</figcaption>
-   </figure>
+ <article>
+   <PvsHero label={'Série: história dos pisos · Capítulo '+chapter} title={data.title} media={<figure><img className="block h-auto w-full rounded-xl" src={data.image} alt={data.alt} width={data.width} height={data.height} fetchPriority="high" decoding="async"/><figcaption className="mt-2 text-xs">{data.caption}</figcaption></figure>}>
+     <p className="text-lg mt-7 max-w-lg">{data.description}</p>
+     <p className="mt-4 text-sm">PVS Decore · <time dateTime={data.date}>{data.humanDate}</time></p>
+     <nav aria-label="Você está aqui" className="flex flex-wrap gap-3 mt-8">
+       <Link className="button secondary" to="/">Início</Link>
+       <Link className="button secondary" to="/blog">Voltar ao blog</Link>
+     </nav>
+   </PvsHero>
+   <div className="bg-white section"><div className="shell">
    <div className="max-w-3xl space-y-4 break-words leading-relaxed [&_h2]:mt-9 [&_h2]:text-2xl [&_h2]:font-semibold [&_ol]:list-decimal [&_ol]:space-y-2 [&_ol]:pl-6 [&_a]:font-semibold [&_a]:underline [&_a]:underline-offset-2" dangerouslySetInnerHTML={{__html:data.body}}/>
    <aside className="card mt-10">
      <h2 className="text-2xl font-semibold">Outros capítulos da série</h2>
@@ -62,6 +63,7 @@ export default function FloorHistory({chapter = 1}:{chapter?:1|2|3|4}){
        <li><Link className="underline" to="/guia-de-pisos">Guia para comparar pisos</Link></li>
      </ul>
    </aside>
+   </div></div>
  </article></>;
 }
 
