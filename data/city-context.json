@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-04",
+  "checkedAt": "2026-12-07",
   "places": {
     "curitiba": {
       "kind": "Município e capital do Paraná",
@@ -8,13 +8,15 @@
     },
     "so-jos-dos-pinhais": {
       "kind": "Município da Região Metropolitana de Curitiba",
-      "text": "São José dos Pinhais integra a Região Metropolitana de Curitiba. É o município da loja e do showroom informados pela PVS: a visita serve para conversar sobre materiais e consultar amostras, sem substituir a avaliação da base no imóvel.",
-      "source": "https://www.amep.pr.gov.br/FAQ/Municipios-da-Regiao-Metropolitana-de-Curitiba"
+      "text": "São José dos Pinhais integra a Região Metropolitana de Curitiba e tinha 334.620 habitantes na estimativa do IBGE para 2021. É o município da loja e do showroom da PVS Decore, na Rua Izabel A Redentora, 1088, e sede do Aeroporto Internacional Afonso Pena, o principal terminal aéreo do Paraná. A área institucional aeroportuária, com cerca de 6,6 km², faz divisa com os bairros Afonso Pena, Aviação, Rio Pequeno, Quissisana, Costeira, Cruzeiro, Águas Belas e Boneca do Iguaçu. A visita ao showroom serve para comparar amostras e discutir materiais; a avaliação da base e as condições de instalação continuam dependendo do endereço do imóvel.",
+      "source": "http://conselhos.sjp.pr.gov.br/wp-content/uploads/2022/02/PLANO-MUNICIPAL-DE-ASSIST%C3%8ANCIA-SOCIAL-2022-2025-VERS%C3%83O-FINAL.pdf",
+      "regionalSource": "https://www.amep.pr.gov.br/FAQ/Municipios-da-Regiao-Metropolitana-de-Curitiba"
     },
     "pinhais": {
       "kind": "Município da Região Metropolitana de Curitiba",
-      "text": "Pinhais é um dos municípios da Região Metropolitana de Curitiba relacionados pela Amep. O município identifica a consulta, mas não determina sozinho como receber os materiais; rua, CEP e acesso ao ambiente entram no planejamento.",
-      "source": "https://www.amep.pr.gov.br/FAQ/Municipios-da-Regiao-Metropolitana-de-Curitiba"
+      "text": "Pinhais é o menor município do Paraná em extensão, com 60,871 km², e o segundo mais povoado do estado, com 127.019 habitantes no Censo 2022. O município é 100% urbano e reúne 15 bairros oficiais — entre eles Weissópolis, o mais populoso, Vargem Grande, Alto Tarumã, Maria Antonieta, Atuba, Centro, Pineville, Alphaville Graciosa e Jardim Amélia — e referências como o Expotrade Convention Center, o Parque da Ciência Newton Freire Maia, o Parque das Águas e a Estrada da Graciosa. A consulta para um imóvel em Pinhais começa pelo endereço completo: bairro, rua, número e CEP definem como organizar medição, entrega e instalação.",
+      "source": "https://pt.wikipedia.org/wiki/Pinhais",
+      "regionalSource": "https://www.amep.pr.gov.br/FAQ/Municipios-da-Regiao-Metropolitana-de-Curitiba"
     },
     "colombo": {
       "kind": "Município da Região Metropolitana de Curitiba",

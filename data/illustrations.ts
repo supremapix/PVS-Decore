@@ -40,4 +40,4 @@ export const ILLUSTRATIONS={
     "alt": "Sala de jantar com piso amadeirado em espinha de peixe — ilustração"
   }
 };
-export const PAGE_ILLUSTRATIONS:Record<string,keyof typeof ILLUSTRATIONS>={"piso-laminado":"laminado","piso-vinilico":"vinilico","rodape-poliestireno":"rodape","instalacao-residencial":"residencial","instalacao-comercial":"comercial","manutencao":"manutencao"};
+export const PAGE_ILLUSTRATIONS:Record<string,keyof typeof ILLUSTRATIONS>={"piso-laminado":"laminado","piso-vinilico":"vinilico","eucafloor-prime-click":"laminado","rodape-poliestireno":"rodape","instalacao-residencial":"residencial","instalacao-comercial":"comercial","manutencao":"manutencao"};

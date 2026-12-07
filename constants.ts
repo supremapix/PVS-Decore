@@ -104,12 +104,13 @@ export interface RichPageData {
   seoDescription: string;
   type: 'product' | 'service';
   contentBlocks: { title: string; content: string }[];
+  faq?: { question: string; answer: string }[];
 }
 
 export const PAGE_CONTENT: Record<string, RichPageData> = {
   "piso-vinilico": {
-    "title": "Piso vinílico: modelos e instalação",
-    "seoDescription": "Compare piso vinílico colado e SPC clicado com a PVS Decore. Entenda ambiente, contrapiso e limpeza antes de solicitar o orçamento.",
+    "title": "Piso vinílico em Curitiba: modelos e instalação",
+    "seoDescription": "Piso vinílico em Curitiba e São José dos Pinhais: compare LVT colado e SPC clicado com a PVS Decore. Entenda ambiente, contrapiso e limpeza antes de solicitar o orçamento.",
     "type": "product",
     "contentBlocks": [
       {
@@ -139,12 +140,42 @@ export const PAGE_CONTENT: Record<string, RichPageData> = {
       {
         "title": "Sol direto, móveis e rotina de uso",
         "content": "Ao enviar fotos, mostre portas envidraçadas, pontos que recebem sol e móveis pesados. Limites de temperatura, dilatação, cargas e rodízios dependem do produto. Para salas comerciais, compare a classe de uso e a camada de uso quando aplicável; a espessura total isolada não explica o desempenho. Registre na proposta os acessórios e os cuidados exigidos para aquela linha."
+      },
+      {
+        "title": "Piso vinílico em Curitiba e São José dos Pinhais",
+        "content": "A loja da PVS Decore fica na Rua Izabel A Redentora, 1088, em São José dos Pinhais, e atende Curitiba e região — Pinhais, Colombo e Araucária — conforme a disponibilidade para o endereço. Em Curitiba, o vinílico é uma escolha frequente para apartamentos no Centro, no Batel, no Água Verde, no Cabral, no Portão e no Juvevê, onde silêncio e instalação sem quebra pesam na decisão. Leve fotos dos ambientes, informe se há móveis no local e diga como o piso será limpo no dia a dia."
+      },
+      {
+        "title": "Vinílico em apartamento: barulho, condomínio e vizinhos",
+        "content": "O piso vinílico é mais silencioso que o laminado ao caminhar, o que ajuda em apartamentos, mas não dispensa verificar o regulamento do condomínio: horários de obra, documentação e exigências de isolamento variam por edifício. A manta, quando admitida, deve ser a indicada no manual da linha — não trate qualquer manta como garantia de isolamento acústico. Informe à equipe se há vizinhos abaixo e qual é a rotina de uso do ambiente."
+      },
+      {
+        "title": "Vinílico sobre cerâmica: quando vale a pena",
+        "content": "Instalar sobre cerâmica evita a quebra do piso antigo, mas só funciona quando a base está firme, nivelada e sem peças soltas. Rejuntes profundos, desníveis e umidade precisam de avaliação antes de qualquer decisão. O guia da PVS sobre piso vinílico sobre cerâmica explica quando a sobreposição é possível e o que conferir na visita. Envie fotos do piso atual e informe a idade e o estado do revestimento."
+      },
+      {
+        "title": "SPC ou LVT colado: como decidir",
+        "content": "O SPC tem núcleo rígido e encaixe clicado; o LVT colado depende de base preparada e adesivo compatível. Para decidir, compare a base que você já tem, a possibilidade de reparo de uma peça, a rotina de limpeza e a indicação de uso da linha. Em cozinhas e áreas de circulação intensa, confirme por escrito a aplicação admitida pelo fabricante. Peça que a proposta identifique fabricante e modelo, não apenas a descrição genérica vinílico."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Piso vinílico pode ser instalado sobre cerâmica?",
+        "answer": "Depende do estado da base e do manual da linha. A cerâmica precisa estar firme, nivelada e sem peças soltas, e a sobreposição deve ser admitida pelo sistema escolhido. Solicite uma avaliação antes de decidir."
+      },
+      {
+        "question": "Piso vinílico faz barulho em apartamento?",
+        "answer": "O vinílico é mais silencioso que o laminado ao caminhar, mas o desempenho acústico depende do sistema, da base e da manta indicada no manual. Verifique também o regulamento do condomínio e os horários permitidos para a obra."
+      },
+      {
+        "question": "Piso vinílico pode molhar?",
+        "answer": "Depende da linha e do sistema. Resistência à água não significa que o piso pode ser lavado ou encharcado: sistemas clicados não devem ser lavados, e a autorização de lavagem de modelos colados deve ser confirmada no manual do fabricante."
       }
     ]
   },
   "piso-laminado": {
-    "title": "Piso laminado: escolha e instalação",
-    "seoDescription": "Pisos laminados para seu projeto em São José dos Pinhais, Curitiba e região. Compare padrões, instalação e condições de uso na PVS Decore.",
+    "title": "Piso laminado em Curitiba: escolha e instalação",
+    "seoDescription": "Piso laminado em Curitiba e São José dos Pinhais: compare padrões Eucafloor, Quick-Step e Durafloor, instalação click e condições de uso com a PVS Decore.",
     "type": "product",
     "contentBlocks": [
       {
@@ -174,6 +205,85 @@ export const PAGE_CONTENT: Record<string, RichPageData> = {
       {
         "title": "Apartamento: confira as exigências antes da compra",
         "content": "Consulte o regulamento de reforma, a documentação solicitada pelo condomínio e os horários permitidos. Manta e revestimento devem ser avaliados como um sistema; não trate qualquer manta como garantia de isolamento acústico. Quando houver requisito de desempenho, solicite a documentação técnica pertinente e orientação do responsável pelo projeto antes de fechar a especificação."
+      },
+      {
+        "title": "Piso laminado em Curitiba e São José dos Pinhais",
+        "content": "A loja da PVS Decore fica na Rua Izabel A Redentora, 1088, em São José dos Pinhais, com showroom para comparar amostras com a luz do ambiente. O atendimento cobre Curitiba — no Batel, no Centro, no Água Verde, no Cabral, no Portão, no Juvevê, no Pinheirinho e no Santa Felicidade — e as cidades vizinhas Pinhais, Colombo e Araucária, conforme a disponibilidade para o endereço. Leve fotos dos cômodos, as medidas e, se houver, o regulamento do condomínio."
+      },
+      {
+        "title": "Laminado no clima de Curitiba: o que observar",
+        "content": "Curitiba tem frio e umidade, e o laminado é um revestimento para ambientes internos secos: infiltrações, vazamentos e umidade ascendente precisam ser resolvidos antes da instalação, pois nenhuma linha corrige um problema de base. Linhas com resistência à água têm condições próprias de instalação e limpeza no manual — não presuma proteção contra água parada. Ventilação do ambiente e limpeza com pano bem torcido, conforme o fabricante, fazem parte da rotina."
+      },
+      {
+        "title": "Eucafloor, Quick-Step e Durafloor: linhas que a PVS trabalha",
+        "content": "A PVS trabalha com as principais linhas de laminado: Eucafloor Prime Click, com encaixe click e padrões como Carvalho Rústico e Nogueira Málaga; Quick-Step, com tecnologia Hydroseal resistente à água e sistema Uniclic; e Durafloor, com as linhas Street e Nature. Compare as linhas por classe de uso, espessura, garantia e disponibilidade do padrão — não apenas pela cor. A página do Eucafloor Prime Click detalha réguas, classe de uso e garantia dessa linha."
+      },
+      {
+        "title": "Quanto tempo dura um piso laminado?",
+        "content": "A durabilidade depende da classe de uso da linha, da qualidade da instalação e da manutenção. Linhas residenciais de alto tráfego, instaladas sobre base avaliada e com manta compatível, duram mais do que uma linha de classe inferior no mesmo ambiente. A garantia varia por linha e por uso — residencial ou comercial — e deve ser confirmada na ficha do modelo. Proteja os pés dos móveis com feltro, use capacho na entrada e siga o manual de limpeza."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Piso laminado pode ser instalado em apartamento em Curitiba?",
+        "answer": "Sim, desde que o regulamento do condomínio permita e a linha seja indicada para o uso do ambiente. Verifique horários de obra, documentação exigida e a manta indicada no manual antes de fechar a compra."
+      },
+      {
+        "question": "Piso laminado aguenta o frio e a umidade de Curitiba?",
+        "answer": "O laminado é indicado para ambientes internos secos. Infiltrações e umidade na base devem ser resolvidas antes da instalação. Linhas com resistência à água têm condições próprias no manual e não dispensam a avaliação do local."
+      },
+      {
+        "question": "Qual a diferença entre piso laminado e piso vinílico?",
+        "answer": "O laminado tem base de HDF com visual de madeira e instalação flutuante por encaixe; o vinílico é mais flexível, mais silencioso e tem linhas próprias para áreas com mais exposição à água. A escolha depende do ambiente, da base e da rotina de limpeza — o guia da PVS compara os dois lado a lado."
+      }
+    ]
+  },
+  "eucafloor-prime-click": {
+    "title": "Eucafloor Prime Click em Curitiba: padrões e instalação",
+    "seoDescription": "Piso laminado Eucafloor Prime Click em Curitiba e São José dos Pinhais: padrões Carvalho Rústico, Nogueira Málaga e Carvalho Maiorca, réguas de 7 mm com encaixe click. Compare e solicite um orçamento na PVS Decore.",
+    "type": "product",
+    "contentBlocks": [
+      {
+        "title": "O que é o Eucafloor Prime Click",
+        "content": "O Prime Click é a linha de piso laminado clicado da Eucafloor, marca da Eucatex. As réguas se encaixam pelo sistema click, sem cola, em instalação flutuante sobre manta compatível — o que deixa a obra mais rápida e limpa do que a instalação colada. O visual reproduz a madeira em textura Wood, com veios e tons que variam por padrão. É uma linha de custo-benefício para quem quer o aconchego da madeira em quartos, salas e escritórios."
+      },
+      {
+        "title": "Padrões da linha Prime Click",
+        "content": "A linha tem padrões em tons claros, médios e escuros, entre eles Carvalho Rústico, Carvalho Maiorca, Carvalho Canela, Carvalho Coimbra, Nogueira Málaga, Cappuccino, Elmo Natural, Terracota, Valencia e Fresno Decapê. O Nogueira Málaga tem tom marrom alaranjado e marcante; o Cappuccino é suave e claro; os carvalhos variam do rústico ao clássico. Como a cor muda com a luz do ambiente, compare as amostras no showroom da PVS ou peça fotos do padrão sob luz natural antes de decidir."
+      },
+      {
+        "title": "Réguas, espessura e classe de uso",
+        "content": "Segundo as informações do fabricante para a linha, as réguas têm 1.357 x 217 mm e 7 mm de espessura, com embalagem de 2,36 m², textura Wood e uso AC3 — residencial de alto tráfego. A garantia informada para a linha é de 12 anos para uso residencial e 2 anos para uso comercial de baixo tráfego. As especificações podem variar por modelo, por isso confirme espessura, classe e garantia na ficha do padrão escolhido antes de fechar o orçamento."
+      },
+      {
+        "title": "Onde usar o Prime Click",
+        "content": "O Prime Click é indicado para quartos, salas, corredores e escritórios residenciais, além de comércio de baixo tráfego, sempre conforme a classe de uso da linha. Não é indicado para banheiros, áreas de serviço, áreas externas ou locais com exposição direta e constante à água. Em cozinhas, a aplicação depende da linha e das condições do ambiente — confirme por escrito a aplicação admitida pelo fabricante e informe como o local é usado e lavado."
+      },
+      {
+        "title": "Instalação click em Curitiba e região",
+        "content": "A instalação é flutuante: as réguas se encaixam sobre manta compatível, respeitando juntas de dilatação, perfis e acessórios especificados. Antes de instalar, a equipe avalia o contrapiso — desníveis e umidade precisam ser tratados, pois a manta não corrige problemas de base. A PVS Decore atende São José dos Pinhais, Curitiba e região (Pinhais, Colombo e Araucária), conforme a disponibilidade para o endereço. Envie cidade, bairro e CEP com fotos dos ambientes para planejar a visita e a medição."
+      },
+      {
+        "title": "Prime Click ou outras linhas: como comparar",
+        "content": "Compare o Prime Click com as outras linhas que a PVS trabalha — Eucafloor Evidence, Quick-Step e Durafloor — pelos mesmos critérios: classe de uso, espessura, garantia, disponibilidade do padrão e prazo de entrega. Uma linha mais espessa ou de classe superior pode valer a pena em salas de grande circulação ou em imóveis com cadeiras de rodízios. Peça propostas do mesmo escopo, com material e instalação separados, e identifique o padrão pelo nome completo, não apenas pela cor na tela."
+      },
+      {
+        "title": "Antes de fechar: medição e orçamento",
+        "content": "Meça cada cômodo e inclua rodapés, perfis de transição, portas e recortes na conta — a área do piso não determina sozinha a quantidade comprada, porque paginação, recortes e embalagem influenciam o aproveitamento. Peça que o orçamento discrimine quantidade de réguas, manta e acessórios compatíveis, preparação da base e instalação, além de disponibilidade e cronograma. Disponibilidade, prazo, preço e garantia dependem do orçamento e da linha escolhida."
+      }
+    ],
+    "faq": [
+      {
+        "question": "O Eucafloor Prime Click pode ser instalado sobre cerâmica?",
+        "answer": "Depende do estado do revestimento existente e do manual da linha. A cerâmica precisa estar firme e nivelada, e a sobreposição deve ser admitida pelo sistema. Solicite uma avaliação da base antes de decidir."
+      },
+      {
+        "question": "Qual é a garantia do Eucafloor Prime Click?",
+        "answer": "Segundo as informações do fabricante para a linha, a garantia é de 12 anos para uso residencial e 2 anos para uso comercial de baixo tráfego. Confirme a garantia na ficha do modelo escolhido, pois as condições podem variar."
+      },
+      {
+        "question": "Onde comprar Eucafloor Prime Click em Curitiba?",
+        "answer": "Na PVS Decore, com showroom na Rua Izabel A Redentora, 1088, em São José dos Pinhais, e atendimento em Curitiba e região. Consulte a disponibilidade do padrão desejado e solicite um orçamento com material e instalação."
       }
     ]
   },

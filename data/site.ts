@@ -4,7 +4,7 @@ const addressParts=CONTACT_ADDRESS.split(',').map(part=>part.trim());
 export const BUSINESS = {name:'PVS Decore',phone:'+'+CONTACT_PHONE,email:CONTACT_EMAIL,street:addressParts.slice(0,2).join(', '),city:addressParts[2].split(' - ')[0],region:addressParts[2].split(' - ')[1],postalCode:addressParts[3]};
 export const MAIN_AREAS = ['São José dos Pinhais','Curitiba','Pinhais','Colombo','Araucária'];
 export const canonicalPath=(path:string)=>(path.split(/[?#]/)[0].replace(/\/+$/,'')||'/');
-export const PRODUCT_LINKS=[{name:'Piso Laminado',url:'/product/piso-laminado'},{name:'Piso Vinílico',url:'/product/piso-vinilico'},{name:'Piso SPC',url:'/product/piso-vinilico#spc'},{name:'Rodapés',url:'/product/rodape-poliestireno'}];
+export const PRODUCT_LINKS=[{name:'Piso Laminado',url:'/product/piso-laminado'},{name:'Piso Vinílico',url:'/product/piso-vinilico'},{name:'Eucafloor Prime Click',url:'/product/eucafloor-prime-click'},{name:'Piso SPC',url:'/product/piso-vinilico#spc'},{name:'Rodapés',url:'/product/rodape-poliestireno'}];
 export function schemaGraph({title,description,path,type,location,image,faq}:{title:string;description:string;path:string;type?:string;location?:string;image?:string;faq?:{question:string;answer:string}[]}){
  const url=SITE_URL+canonicalPath(path),org=SITE_URL+'/#organization',website=SITE_URL+'/#website';
  const graph:Record<string,unknown>[]=[
