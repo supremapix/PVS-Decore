@@ -7,6 +7,10 @@
     {
       "question": "Batel e Batel Soho indicam duas lojas da PVS?",
       "answer": "Não. Batel é um bairro de Curitiba; Batel Soho é uma referência de circuito na região da Praça Espanha. Essas denominações ajudam a localizar a consulta, mas não representam filiais da PVS. A loja e o showroom informados ficam em São José dos Pinhais; envie rua, número e CEP."
+    },
+    {
+      "question": "Vale comparar o Eucafloor Prime Click para um apartamento no Batel?",
+      "answer": "Vale incluir na comparação se você procura um laminado click: a linha Prime Click tem réguas de 1.357 x 217 mm, 7 mm de espessura e padrões como Carvalho Maiorca, Cappuccino e Valencia, com garantia residencial informada pelo fabricante. Para um apartamento no Batel, confira também as regras do condomínio, a manta e os requisitos acústicos aplicáveis ao imóvel, além da base e das transições com outros revestimentos. Veja a página do Eucafloor Prime Click no site da PVS e confirme amostra e disponibilidade antes de decidir."
     }
   ],
   "cidade-industrial-de-curitiba": [
@@ -89,6 +93,26 @@
     {
       "question": "Como comparar propostas para trocar o piso sem misturar escopos em Araucária?",
       "answer": "Confirme se ambas incluem retirada e descarte do revestimento, preparo da base e acabamentos nas portas. Em imóveis comerciais, indique também quais áreas precisam continuar acessíveis durante o serviço. Compare os totais somente depois de alinhar esses itens."
+    }
+  ],
+  "centro": [
+    {
+      "question": "Piso laminado ou vinílico para uma sala comercial no Centro: como decidir?",
+      "answer": "Comece pelo uso do espaço: circulação de clientes e funcionários, cadeiras com rodízios, mobiliário fixo e rotina de limpeza. Compare linhas com indicação comercial do fabricante na ficha do produto — laminado e vinílico com a mesma aparência podem ter classes de uso diferentes. Envie fotos, medidas por ambiente e o endereço completo no Centro para a PVS comparar as opções e o escopo instalado, incluindo preparação da base, rodapés e perfis."
+    },
+    {
+      "question": "Como planejar entrega e instalação em um prédio comercial no Centro sem prometer parar a operação?",
+      "answer": "Informe as regras do prédio para recebimento de materiais, uso de elevador ou escadas, horários permitidos e quais ambientes podem ficar livres em cada etapa. Com essas informações, a proposta pode separar entrega, preparação e instalação por ambiente. Manter a operação funcionando durante o serviço depende dessa avaliação e das condições contratadas; não presuma execução sem interrupção ou em horário especial sem que isso conste na proposta."
+    }
+  ],
+  "cabral": [
+    {
+      "question": "Qual piso funciona melhor em um home office no Cabral com cadeira de rodízios?",
+      "answer": "Depende da linha, não só do material: descreva o tipo de rodízio, as horas de uso e a movimentação sobre o piso, e confira na ficha do fabricante a compatibilidade e a proteção recomendada. Um laminado ou vinílico de uso residencial leve não deve ser escolhido apenas por combinar com a mesa. Envie fotos do cômodo, medidas e o endereço no Cabral para comparar linhas indicadas para esse uso e o custo do conjunto instalado."
+    },
+    {
+      "question": "A PVS faz medição e instalação de piso no Cabral?",
+      "answer": "A loja e o showroom da PVS Decore ficam em São José dos Pinhais, na Rua Izabel A Redentora, 1088. Para um imóvel no Cabral, em Curitiba, envie rua, número, CEP, fotos e medidas aproximadas pelo WhatsApp (41) 3076-6240: a equipe confirma disponibilidade, medição, entrega e instalação para o endereço completo antes de fechar a proposta."
     }
   ]
 }
