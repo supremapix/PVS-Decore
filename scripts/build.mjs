@@ -22,7 +22,7 @@ for(const route of [...new Set(routes),'/404']){
 }
 const escape=value=>value.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;');
 const origin='https://www.pvsdecore.com.br';
-const LASTMOD={'/':'2026-12-05','/blog':'2026-12-05','/blog/piso-laminado-ou-vinilico-qual-escolher':'2026-12-05','/product/piso-laminado':'2026-12-06','/product/piso-vinilico':'2026-12-06','/product/eucafloor-prime-click':'2026-12-06','/cidade/so-jos-dos-pinhais':'2026-12-07','/cidade/pinhais':'2026-12-07','/bairro/batel':'2026-12-08','/bairro/centro':'2026-12-08','/bairro/cabral':'2026-12-08'};
+const LASTMOD={'/':'2026-12-05','/blog':'2026-12-09','/blog/piso-laminado-ou-vinilico-qual-escolher':'2026-12-05','/product/piso-laminado':'2026-12-06','/product/piso-vinilico':'2026-12-06','/product/eucafloor-prime-click':'2026-12-06','/cidade/so-jos-dos-pinhais':'2026-12-07','/cidade/pinhais':'2026-12-07','/bairro/batel':'2026-12-08','/bairro/centro':'2026-12-08','/bairro/cabral':'2026-12-08','/blog/piso-laminado-em-apartamento-condominio-barulho':'2026-12-09'};
 await writeFile('dist/sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">'+indexed.map(({route,images})=>'<url><loc>'+origin+escape(route)+'</loc>'+(LASTMOD[route]?'<lastmod>'+LASTMOD[route]+'</lastmod>':'')+images.map(src=>'<image:image><image:loc>'+origin+escape(src)+'</image:loc></image:image>').join('')+'</url>').join('\n')+'</urlset>');
 console.log(`Generated ${routes.length} existing routes, a 404 page and ${indexed.length} sitemap entries.`);
 

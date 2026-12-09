@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Piso laminado em apartamento com manta acústica">
+<rect width="1200" height="675" fill="#f4ead9"/>
+<rect x="0" y="0" width="1200" height="300" fill="#efe3cd"/>
+<rect x="820" y="40" width="300" height="220" rx="8" fill="#dbeafe" stroke="#ffffff" stroke-width="10"/>
+<line x1="970" y1="40" x2="970" y2="260" stroke="#ffffff" stroke-width="8"/>
+<circle cx="1040" cy="95" r="28" fill="#fbbf24"/>
+<g font-family="Inter, system-ui, sans-serif" font-weight="800" fill="#4a3220"><text x="50" y="95" font-size="52">Piso laminado</text><text x="50" y="155" font-size="52">em apartamento</text><text x="50" y="205" font-size="28" font-weight="600" fill="#7a5c38">Condomínio, barulho e manta acústica</text></g>
+<g fill="#9a3412"><rect x="90" y="230" width="340" height="70" rx="18"/><rect x="70" y="275" width="380" height="55" rx="16"/><rect x="70" y="255" width="45" height="75" rx="14"/><rect x="405" y="255" width="45" height="75" rx="14"/></g>
+<rect x="0" y="300" width="1200" height="14" fill="#ffffff"/><rect x="0" y="314" width="1200" height="8" fill="#d8c9ae"/>
+<rect x="0" y="322" width="300" height="34" fill="#d9b48a"/>
+<path d="M15 336 q 90 5 260 0" stroke="#8a6a44" stroke-width="2" fill="none" opacity="0.3"/>
+<rect x="0" y="322" width="2" height="34" fill="#7a5c38" opacity="0.45"/>
+<rect x="300" y="322" width="300" height="34" fill="#d9b48a"/>
+<path d="M315 336 q 90 5 260 0" stroke="#8a6a44" stroke-width="2" fill="none" opacity="0.3"/>
+<rect x="300" y="322" width="2" height="34" fill="#7a5c38" opacity="0.45"/>
+<rect x="600" y="322" width="300" height="34" fill="#d9b48a"/>
+<path d="M615 336 q 90 5 260 0" stroke="#8a6a44" stroke-width="2" fill="none" opacity="0.3"/>
+<rect x="600" y="322" width="2" height="34" fill="#7a5c38" opacity="0.45"/>
+<rect x="900" y="322" width="300" height="34" fill="#d9b48a"/>
+<path d="M915 336 q 90 5 260 0" stroke="#8a6a44" stroke-width="2" fill="none" opacity="0.3"/>
+<rect x="900" y="322" width="2" height="34" fill="#7a5c38" opacity="0.45"/>
+<rect x="0" y="322" width="1200" height="2" fill="#6d4a26" opacity="0.35"/>
+<rect x="-120" y="356" width="300" height="38" fill="#cfa87c"/>
+<path d="M-105 371 q 90 5 260 0" stroke="#8a6a44" stroke-width="2" fill="none" opacity="0.3"/>
+<rect x="-120" y="356" width="2" height="38" fill="#7a5c38" opacity="0.45"/>
+<rect x="180" y="356" width="300" height="38" fill="#cfa87c"/>
+<path d="M195 371 q 90 5 260 0" stroke="#8a6a44" stroke-width="2" fill="none" opacity="0.3"/>
+<rect x="180" y="356" width="2" height="38" fill="#7a5c38" opacity="0.45"/>
+<rect x="480" y="356" width="300" height="38" fill="#cfa87c"/>
+<path d="M495 371 q 90 5 260 0" stroke="#8a6a44" stroke-width="2" fill="none" opacity="0.3"/>
+<rect x="480" y="356" width="2" height="38" fill="#7a5c38" opacity="0.45"/>
+<rect x="780" y="356" width="300" height="38" fill="#cfa87c"/>
+<path d="M795 371 q 90 5 260 0" stroke="#8a6a44" stroke-width="2" fill="none" opacity="0.3"/>
+<rect x="780" y="356" width="2" height="38" fill="#7a5c38" opacity="0.45"/>
+<rect x="1080" y="356" width="300" height="38" fill="#cfa87c"/>
+<path d="M1095 371 q 90 5 260 0" stroke="#8a6a44" stroke-width="2" fill="none" opacity="0.3"/>
+<rect x="1080" y="356" width="2" height="38" fill="#7a5c38" opacity="0.45"/>
+<rect x="0" y="356" width="1200" height="2" fill="#6d4a26" opacity="0.35"/>
+<rect x="0" y="394" width="300" height="42" fill="#e0bd96"/>
+<path d="M15 411 q 90 5 260 0" stroke="#8a6a44" stroke-width="2" fill="none" opacity="0.3"/>
+<rect x="0" y="394" width="2" height="42" fill="#7a5c38" opacity="0.45"/>
+<rect x="300" y="394" width="300" height="42" fill="#e0bd96"/>
+<path d="M315 411 q 90 5 260 0" stroke="#8a6a44" stroke-width="2" fill="none" opacity="0.3"/>
+<rect x="300" y="394" width="2" height="42" fill="#7a5c38" opacity="0.45"/>
+<rect x="600" y="394" width="300" height="42" fill="#e0bd96"/>
+<path d="M615 411 q 90 5 260 0" stroke="#8a6a44" stroke-width="2" fill="none" opacity="0.3"/>
+<rect x="600" y="394" width="2" height="42" fill="#7a5c38" opacity="0.45"/>
+<rect x="900" y="394" width="300" height="42" fill="#e0bd96"/>
+<path d="M915 411 q 90 5 260 0" stroke="#8a6a44" stroke-width="2" fill="none" opacity="0.3"/>
+<rect x="900" y="394" width="2" height="42" fill="#7a5c38" opacity="0.45"/>
+<rect x="0" y="394" width="1200" height="2" fill="#6d4a26" opacity="0.35"/>
+<rect x="-120" y="436" width="300" height="46" fill="#c1926a"/>
+<path d="M-105 454 q 90 5 260 0" stroke="#8a6a44" stroke-width="2" fill="none" opacity="0.3"/>
+<rect x="-120" y="436" width="2" height="46" fill="#7a5c38" opacity="0.45"/>
+<rect x="180" y="436" width="300" height="46" fill="#c1926a"/>
+<path d="M195 454 q 90 5 260 0" stroke="#8a6a44" stroke-width="2" fill="none" opacity="0.3"/>
+<rect x="180" y="436" width="2" height="46" fill="#7a5c38" opacity="0.45"/>
+<rect x="480" y="436" width="300" height="46" fill="#c1926a"/>
+<path d="M495 454 q 90 5 260 0" stroke="#8a6a44" stroke-width="2" fill="none" opacity="0.3"/>
+<rect x="480" y="436" width="2" height="46" fill="#7a5c38" opacity="0.45"/>
+<rect x="780" y="436" width="300" height="46" fill="#c1926a"/>
+<path d="M795 454 q 90 5 260 0" stroke="#8a6a44" stroke-width="2" fill="none" opacity="0.3"/>
+<rect x="780" y="436" width="2" height="46" fill="#7a5c38" opacity="0.45"/>
+<rect x="1080" y="436" width="300" height="46" fill="#c1926a"/>
+<path d="M1095 454 q 90 5 260 0" stroke="#8a6a44" stroke-width="2" fill="none" opacity="0.3"/>
+<rect x="1080" y="436" width="2" height="46" fill="#7a5c38" opacity="0.45"/>
+<rect x="0" y="436" width="1200" height="2" fill="#6d4a26" opacity="0.35"/>
+<rect x="0" y="482" width="300" height="50" fill="#d9b48a"/>
+<path d="M15 502 q 90 5 260 0" stroke="#8a6a44" stroke-width="2" fill="none" opacity="0.3"/>
+<rect x="0" y="482" width="2" height="50" fill="#7a5c38" opacity="0.45"/>
+<rect x="300" y="482" width="300" height="50" fill="#d9b48a"/>
+<path d="M315 502 q 90 5 260 0" stroke="#8a6a44" stroke-width="2" fill="none" opacity="0.3"/>
+<rect x="300" y="482" width="2" height="50" fill="#7a5c38" opacity="0.45"/>
+<rect x="600" y="482" width="300" height="50" fill="#d9b48a"/>
+<path d="M615 502 q 90 5 260 0" stroke="#8a6a44" stroke-width="2" fill="none" opacity="0.3"/>
+<rect x="600" y="482" width="2" height="50" fill="#7a5c38" opacity="0.45"/>
+<rect x="900" y="482" width="300" height="50" fill="#d9b48a"/>
+<path d="M915 502 q 90 5 260 0" stroke="#8a6a44" stroke-width="2" fill="none" opacity="0.3"/>
+<rect x="900" y="482" width="2" height="50" fill="#7a5c38" opacity="0.45"/>
+<rect x="0" y="482" width="1200" height="2" fill="#6d4a26" opacity="0.35"/>
+<rect x="-120" y="532" width="300" height="54" fill="#cfa87c"/>
+<path d="M-105 554 q 90 5 260 0" stroke="#8a6a44" stroke-width="2" fill="none" opacity="0.3"/>
+<rect x="-120" y="532" width="2" height="54" fill="#7a5c38" opacity="0.45"/>
+<rect x="180" y="532" width="300" height="54" fill="#cfa87c"/>
+<path d="M195 554 q 90 5 260 0" stroke="#8a6a44" stroke-width="2" fill="none" opacity="0.3"/>
+<rect x="180" y="532" width="2" height="54" fill="#7a5c38" opacity="0.45"/>
+<rect x="480" y="532" width="300" height="54" fill="#cfa87c"/>
+<path d="M495 554 q 90 5 260 0" stroke="#8a6a44" stroke-width="2" fill="none" opacity="0.3"/>
+<rect x="480" y="532" width="2" height="54" fill="#7a5c38" opacity="0.45"/>
+<rect x="780" y="532" width="300" height="54" fill="#cfa87c"/>
+<path d="M795 554 q 90 5 260 0" stroke="#8a6a44" stroke-width="2" fill="none" opacity="0.3"/>
+<rect x="780" y="532" width="2" height="54" fill="#7a5c38" opacity="0.45"/>
+<rect x="1080" y="532" width="300" height="54" fill="#cfa87c"/>
+<path d="M1095 554 q 90 5 260 0" stroke="#8a6a44" stroke-width="2" fill="none" opacity="0.3"/>
+<rect x="1080" y="532" width="2" height="54" fill="#7a5c38" opacity="0.45"/>
+<rect x="0" y="532" width="1200" height="2" fill="#6d4a26" opacity="0.35"/>
+<g font-family="Inter, system-ui, sans-serif"><rect x="700" y="360" width="450" height="92" rx="14" fill="#1f2937" opacity="0.92"/><text x="730" y="400" font-size="27" font-weight="800" fill="#fdba74">Manta acústica sob o laminado</text><text x="730" y="434" font-size="23" fill="#ffffff">menos ruído para o vizinho de baixo</text></g>
+<rect x="0" y="579" width="1200" height="96" fill="#1f2937"/><rect x="0" y="579" width="1200" height="6" fill="#f97316"/>
+<g font-family="Inter, system-ui, sans-serif" fill="#ffffff"><text x="40" y="617" font-size="30" font-weight="800" letter-spacing="1">PVS DECORE</text><text x="40" y="651" font-size="24" font-weight="600" fill="#fdba74">(41) 3076-6240</text><text x="1190" y="617" font-size="22" text-anchor="end">Rua Izabel A Redentora, 1088</text><text x="1190" y="651" font-size="22" text-anchor="end">São José dos Pinhais – PR</text></g>
+</svg>
