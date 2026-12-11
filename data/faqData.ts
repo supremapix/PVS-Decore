@@ -5,7 +5,7 @@ export const FAQ_CATEGORIES:FAQCategory[]=[
     "id": "escolha",
     "name": "Escolha do material",
     "icon": "?",
-    "count": 2,
+    "count": 4,
     "questions": [
       {
         "question": "Qual piso escolher para meu ambiente?",
@@ -17,6 +17,18 @@ export const FAQ_CATEGORIES:FAQCategory[]=[
         "question": "Vinílico e laminado podem receber água?",
         "answer": "A resistência depende da linha e não substitui impermeabilização. Siga o manual de instalação e limpeza do produto.",
         "id": "escolha-q1",
+        "aliases": []
+      },
+      {
+        "question": "Piso vinílico na cozinha pode molhar?",
+        "answer": "Respingos e limpeza úmida conforme o manual são o uso esperado das linhas indicadas para cozinha. Água parada, vazamento e encharcar o piso não são: vinílico não substitui impermeabilização. Compare LVT colado e SPC clicado no guia de piso vinílico na cozinha do blog da PVS Decore.",
+        "id": "escolha-q2",
+        "aliases": ["vinilico-cozinha"]
+      },
+      {
+        "question": "Qual piso é melhor para casa com pet?",
+        "answer": "Depende do porte do animal, das unhas e da rotina de limpeza. Vinílico e SPC costumam ser avaliados pela tolerância a respingos e pela limpeza; no laminado, confira a classe de uso e a resistência a riscos da linha. Use feltros, corte as unhas do pet e siga o manual de limpeza.",
+        "id": "escolha-q3",
         "aliases": []
       }
     ]
@@ -45,7 +57,7 @@ export const FAQ_CATEGORIES:FAQCategory[]=[
     "id": "orcamento",
     "name": "Orçamento e atendimento",
     "icon": "?",
-    "count": 3,
+    "count": 4,
     "questions": [
       {
         "question": "O que enviar para pedir orçamento?",
@@ -64,6 +76,12 @@ export const FAQ_CATEGORIES:FAQCategory[]=[
         "answer": "São José dos Pinhais, Curitiba, Pinhais, Colombo e Araucária são referências de atendimento no site. Confirme entrega e instalação para seu endereço. Outras localidades exigem consulta.",
         "id": "orcamento-q2",
         "aliases": []
+      },
+      {
+        "question": "A PVS Decore atende quais bairros de Curitiba?",
+        "answer": "A loja e o showroom ficam em São José dos Pinhais, na Rua Izabel A Redentora, 1088, e o atendimento cobre Curitiba — no Batel, no Centro, no Água Verde, no Cabral, no Portão, no Juvevê, no Pinheirinho, no Santa Felicidade e nos demais bairros — além de Pinhais, Colombo e Araucária, com medição e instalação confirmadas para o endereço pelo telefone (41) 3076-6240.",
+        "id": "orcamento-q3",
+        "aliases": ["bairros-atendidos"]
       }
     ]
   },
