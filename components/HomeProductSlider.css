@@ -18,7 +18,7 @@
 .pvs-product-slider__toggle svg{padding:0}
 .pvs-home-feature__copy{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);align-items:end;gap:clamp(18px,5vw,66px);padding-top:clamp(25px,4vw,54px)}
 .pvs-home-feature__copy h1{font-size:clamp(2.35rem,4.25vw,4.2rem);margin-top:10px}
-.pvs-home-feature__copy .pvs-home-feature__intro>p{margin-top:0;max-width:56ch}
+.pvs-home-feature__copy .pvs-home-feature__intro>p:first-child{margin-top:0;max-width:56ch}
 @keyframes pvs-slider-progress{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @media(max-width:700px){
  .pvs-product-slider__stage{aspect-ratio:4/3}

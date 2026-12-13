@@ -77,9 +77,9 @@ export default function HomeProductSlider() {
         {slides.map(({file, name, alt}, index) => (
           <figure key={file} className="pvs-product-slider__slide" data-current={index === active} data-slide={index + 1} aria-hidden={index !== active} aria-label={name}>
             <img src={'/imagens/' + file + '.webp'}
-              srcSet={'/imagens/' + file + '-800.webp 800w, /imagens/' + file + '.webp 1536w'}
+              srcSet={'/imagens/' + file + '-800.webp 800w, /imagens/' + file + '.webp 1200w'}
               sizes="(max-width: 767px) calc(100vw - 32px), (max-width: 1240px) calc(100vw - 40px), 1200px"
-              width="1536" height="1024" alt={alt} loading={index === 0 ? 'eager' : 'lazy'} decoding="async" />
+              width="1200" height="800" alt={alt} loading={index === 0 ? 'eager' : 'lazy'} decoding="async" />
           </figure>
         ))}
       </div>
