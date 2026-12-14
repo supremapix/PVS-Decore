@@ -311,7 +311,7 @@ const sixthFaqs=[
 export function PisoParaPet(){
  const schema={'@context':'https://schema.org','@type':'BlogPosting','@id':SITE_URL+PVS_SIXTH_POST+'#article',headline:sixthHeadline,description:sixthDescription,inLanguage:'pt-BR',datePublished:'2026-12-14',dateModified:'2026-12-14',mainEntityOfPage:{'@id':SITE_URL+PVS_SIXTH_POST+'#webpage'},publisher:{'@id':SITE_URL+'/#organization'},image:SITE_URL+'/imagens/blog/piso-para-quem-tem-pet.svg'};
  const faqSchema={'@context':'https://schema.org','@type':'FAQPage','@id':SITE_URL+PVS_SIXTH_POST+'#faq',mainEntity:sixthFaqs.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))};
- return <><EnhancedSEO title={sixthTitle} description={sixthDescription} url={PVS_SIXTH_POST} type="article" image="/imagens/blog/piso-para-quem-tem-pet.svg"/>
+ return <><EnhancedSEO title={sixthTitle} description={sixthDescription} url={PVS_SIXTH_POST} type="article"/>
  <Helmet><script type="application/ld+json" id="pvs-blogposting-pet">{JSON.stringify(schema)}</script><script type="application/ld+json" id="pvs-faq-pet">{JSON.stringify(faqSchema)}</script></Helmet>
  <article className="shell section max-w-5xl">
  <nav aria-label="Você está em" className="mb-6"><Link className="underline" to={PVS_BLOG_PATH}>Blog PVS Decore</Link><span aria-hidden="true"> / </span><span aria-current="page">Piso para quem tem pet</span></nav>
