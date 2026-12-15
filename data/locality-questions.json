@@ -144,5 +144,35 @@
       "question": "O que entra no orçamento de troca de piso no Capão Raso?",
       "answer": "Uma proposta comparável separa material identificado por marca e linha, quantidade, preparação da base, manta ou adesivo quando aplicáveis, rodapés, perfis, entrega e instalação. Preço, prazo e garantia dependem da linha e do escopo, por isso a PVS não publica valores fixos: envie endereço no Capão Raso, medidas e fotos para receber o orçamento detalhado."
     }
+  ],
+  "xaxim": [
+    {
+      "question": "Dá para trocar o piso morando na casa no Xaxim?",
+      "answer": "Em muitos casos, sim, executando por cômodos: sistemas clicados de laminado e SPC avançam ambiente por ambiente, com transições e rodapés definidos por etapa. O vinílico colado depende da preparação da base e da cura do adesivo indicada pelo fabricante. Informe móveis que permanecem e qual cômodo precisa voltar ao uso primeiro para a PVS montar a ordem de execução na proposta."
+    },
+    {
+      "question": "A PVS entrega e instala piso no Xaxim?",
+      "answer": "A PVS Decore atende Curitiba e região a partir da loja e showroom na Rua Izabel A Redentora, 1088, em São José dos Pinhais, pelo telefone (41) 3076-6240. Envie rua, número e CEP do endereço no Xaxim, medidas por ambiente e fotos da base para confirmar atendimento, disponibilidade da linha e o escopo de entrega e instalação na proposta."
+    }
+  ],
+  "novo-mundo": [
+    {
+      "question": "Como comparar orçamento de piso sem cair em escopo diferente no Novo Mundo?",
+      "answer": "Peça material, perdas de corte, preparação da base, rodapés, perfis, instalação e transporte discriminados em cada proposta. Linhas como o Eucafloor Prime Click (réguas de 1.357 x 217 mm, 7 mm) só são comparáveis com o mesmo escopo técnico. O guia de quanto custa trocar o piso em Curitiba, no blog da PVS, lista os fatores que formam o preço final."
+    },
+    {
+      "question": "A PVS entrega e instala piso no Novo Mundo?",
+      "answer": "A PVS Decore atende Curitiba e região a partir da loja e showroom na Rua Izabel A Redentora, 1088, em São José dos Pinhais, pelo telefone (41) 3076-6240. Envie rua, número e CEP do endereço no Novo Mundo, medidas por ambiente e fotos da base para confirmar atendimento, disponibilidade da linha e o escopo de entrega e instalação na proposta."
+    }
+  ],
+  "fanny": [
+    {
+      "question": "Rodapé de poliestireno ou MDF: qual escolher no Fanny?",
+      "answer": "Em cozinha, lavabo e área de serviço, o poliestireno tolera melhor a umidade e os respingos do dia a dia; o MDF pede ambiente seco. Junto a armários planejados, defina altura, trechos livres de parede e a ordem entre piso, marcenaria e acabamento antes da montagem, comparando a amostra do rodapé com a do piso sob a mesma luz."
+    },
+    {
+      "question": "A PVS entrega e instala piso no Fanny?",
+      "answer": "A PVS Decore atende Curitiba e região a partir da loja e showroom na Rua Izabel A Redentora, 1088, em São José dos Pinhais, pelo telefone (41) 3076-6240. Envie rua, número e CEP do endereço no Fanny, medidas por ambiente e fotos da base e dos armários para confirmar atendimento, disponibilidade da linha e o escopo de entrega e instalação na proposta."
+    }
   ]
 }

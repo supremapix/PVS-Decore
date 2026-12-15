@@ -58,7 +58,7 @@ export function PisoSobreCeramica(){
 
 export function LaminadoOuVinilico(){
  const schema={'@context':'https://schema.org','@type':'BlogPosting','@id':SITE_URL+PVS_SECOND_POST+'#article',headline:secondHeadline,description:secondDescription,inLanguage:'pt-BR',datePublished:'2026-12-05',mainEntityOfPage:{'@id':SITE_URL+PVS_SECOND_POST+'#webpage'},publisher:{'@id':SITE_URL+'/#organization'},image:SITE_URL+'/imagens/blog/piso-laminado-ou-vinilico.svg'};
- return <><EnhancedSEO title={secondTitle} description={secondDescription} url={PVS_SECOND_POST} type="article" image="/imagens/blog/piso-laminado-ou-vinilico.svg"/>
+ return <><EnhancedSEO title={secondTitle} description={secondDescription} url={PVS_SECOND_POST} type="article"/>
  <Helmet><script type="application/ld+json" id="pvs-blogposting-laminado-vinilico">{JSON.stringify(schema)}</script></Helmet>
  <article className="shell section max-w-5xl">
  <nav aria-label="Você está em" className="mb-6"><Link className="underline" to={PVS_BLOG_PATH}>Blog PVS Decore</Link><span aria-hidden="true"> / </span><span aria-current="page">Laminado ou vinílico</span></nav>
@@ -125,7 +125,7 @@ export function LaminadoApartamento(){
  ];
  const schema={'@context':'https://schema.org','@type':'BlogPosting','@id':SITE_URL+PVS_THIRD_POST+'#article',headline:thirdHeadline,description:thirdDescription,inLanguage:'pt-BR',datePublished:'2026-12-09',dateModified:'2026-12-09',mainEntityOfPage:{'@id':SITE_URL+PVS_THIRD_POST+'#webpage'},publisher:{'@id':SITE_URL+'/#organization'},image:SITE_URL+'/imagens/blog/piso-laminado-apartamento.svg'};
  const faqSchema={'@context':'https://schema.org','@type':'FAQPage','@id':SITE_URL+PVS_THIRD_POST+'#faq',mainEntity:faqs.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))};
- return <><EnhancedSEO title={thirdTitle} description={thirdDescription} url={PVS_THIRD_POST} type="article" image="/imagens/blog/piso-laminado-apartamento.svg"/>
+ return <><EnhancedSEO title={thirdTitle} description={thirdDescription} url={PVS_THIRD_POST} type="article"/>
  <Helmet><script type="application/ld+json" id="pvs-blogposting-laminado-apartamento">{JSON.stringify(schema)}</script><script type="application/ld+json" id="pvs-faq-laminado-apartamento">{JSON.stringify(faqSchema)}</script></Helmet>
  <article className="shell section max-w-5xl">
  <nav aria-label="Você está em" className="mb-6"><Link className="underline" to={PVS_BLOG_PATH}>Blog PVS Decore</Link><span aria-hidden="true"> / </span><span aria-current="page">Laminado em apartamento</span></nav>
@@ -183,7 +183,7 @@ const fourthFaqs=[
 export function VinilicoCozinha(){
  const schema={'@context':'https://schema.org','@type':'BlogPosting','@id':SITE_URL+PVS_FOURTH_POST+'#article',headline:fourthHeadline,description:fourthDescription,inLanguage:'pt-BR',datePublished:'2026-12-11',dateModified:'2026-12-11',mainEntityOfPage:{'@id':SITE_URL+PVS_FOURTH_POST+'#webpage'},publisher:{'@id':SITE_URL+'/#organization'},image:SITE_URL+'/imagens/blog/piso-vinilico-cozinha.svg'};
  const faqSchema={'@context':'https://schema.org','@type':'FAQPage','@id':SITE_URL+PVS_FOURTH_POST+'#faq',mainEntity:fourthFaqs.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))};
- return <><EnhancedSEO title={fourthTitle} description={fourthDescription} url={PVS_FOURTH_POST} type="article" image="/imagens/blog/piso-vinilico-cozinha.svg"/>
+ return <><EnhancedSEO title={fourthTitle} description={fourthDescription} url={PVS_FOURTH_POST} type="article"/>
  <Helmet><script type="application/ld+json" id="pvs-blogposting-vinilico-cozinha">{JSON.stringify(schema)}</script><script type="application/ld+json" id="pvs-faq-vinilico-cozinha">{JSON.stringify(faqSchema)}</script></Helmet>
  <article className="shell section max-w-5xl">
  <nav aria-label="Você está em" className="mb-6"><Link className="underline" to={PVS_BLOG_PATH}>Blog PVS Decore</Link><span aria-hidden="true"> / </span><span aria-current="page">Vinílico na cozinha</span></nav>
@@ -246,7 +246,7 @@ const fifthFaqs=[
 export function QuantoCustaTrocarPiso(){
  const schema={'@context':'https://schema.org','@type':'BlogPosting','@id':SITE_URL+PVS_FIFTH_POST+'#article',headline:fifthHeadline,description:fifthDescription,inLanguage:'pt-BR',datePublished:'2026-12-12',dateModified:'2026-12-12',mainEntityOfPage:{'@id':SITE_URL+PVS_FIFTH_POST+'#webpage'},publisher:{'@id':SITE_URL+'/#organization'},image:SITE_URL+'/imagens/blog/quanto-custa-trocar-piso-curitiba.svg'};
  const faqSchema={'@context':'https://schema.org','@type':'FAQPage','@id':SITE_URL+PVS_FIFTH_POST+'#faq',mainEntity:fifthFaqs.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))};
- return <><EnhancedSEO title={fifthTitle} description={fifthDescription} url={PVS_FIFTH_POST} type="article" image="/imagens/blog/quanto-custa-trocar-piso-curitiba.svg"/>
+ return <><EnhancedSEO title={fifthTitle} description={fifthDescription} url={PVS_FIFTH_POST} type="article"/>
  <Helmet><script type="application/ld+json" id="pvs-blogposting-quanto-custa">{JSON.stringify(schema)}</script><script type="application/ld+json" id="pvs-faq-quanto-custa">{JSON.stringify(faqSchema)}</script></Helmet>
  <article className="shell section max-w-5xl">
  <nav aria-label="Você está em" className="mb-6"><Link className="underline" to={PVS_BLOG_PATH}>Blog PVS Decore</Link><span aria-hidden="true"> / </span><span aria-current="page">Quanto custa trocar o piso</span></nav>
