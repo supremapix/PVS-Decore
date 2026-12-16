@@ -1,3 +1,4 @@
+import {gallery,reference} from '../components/FeatureHero';
 import PvsHero from '../components/PvsHero';
 import React from 'react';
 import {Helmet} from 'react-helmet-async';
@@ -38,7 +39,7 @@ export default function FloorHistory({chapter = 1}:{chapter?:1|2|3|4}){
    <script type="application/ld+json" id="pvs-history-breadcrumbs">{JSON.stringify(breadcrumbs)}</script>
  </Helmet>
  <article>
-   <PvsHero label={'Série: história dos pisos · Capítulo '+chapter} title={data.title} media={<figure><img className="block h-auto w-full rounded-xl" src={data.image} alt={data.alt} width={data.width} height={data.height} fetchPriority="high" decoding="async"/><figcaption className="mt-2 text-xs">{data.caption}</figcaption></figure>}>
+   <PvsHero label={'Série: história dos pisos · Capítulo '+chapter} title={data.title} images={gallery(reference(data.image,data.title,data.alt,data.caption),chapter===4?'rodape':chapter===3?'vinilico':chapter===2?'laminado':'amostras')} media={<figure><img className="block h-auto w-full rounded-xl" src={data.image} alt={data.alt} width={data.width} height={data.height} fetchPriority="high" decoding="async"/><figcaption className="mt-2 text-xs">{data.caption}</figcaption></figure>}>
      <p className="text-lg mt-7 max-w-lg">{data.description}</p>
      <p className="mt-4 text-sm">PVS Decore · <time dateTime={data.date}>{data.humanDate}</time></p>
      <nav aria-label="Você está aqui" className="flex flex-wrap gap-3 mt-8">

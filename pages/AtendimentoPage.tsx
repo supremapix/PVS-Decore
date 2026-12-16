@@ -1,3 +1,4 @@
+import FeatureHero,{gallery,reference} from '../components/FeatureHero';
 import React from 'react';
 import { Link } from 'react-router-dom';
 import EnhancedSEO from '../components/EnhancedSEO';
@@ -12,12 +13,12 @@ export default function AtendimentoPage() {
       image={PVS_ATENDIMENTO_COVER}
     />
     <article className="shell section max-w-6xl">
-      <header className="max-w-3xl mb-10 md:mb-14">
+      <FeatureHero images={PVS_ATENDIMENTO_STEPS.filter(step=>step.frame!==null).map(step=>reference('/imagens/atendimento/quadro-'+step.frame+'.webp',step.title,step.alt,'Quadro ilustrativo do guia de atendimento; as condições de cada projeto são confirmadas pela PVS.',undefined))}>
         <p className="eyebrow">Guia em quadrinhos · 6 etapas</p>
         <h1 className="editorial-title text-4xl md:text-6xl mt-4">Do primeiro contato ao piso instalado.</h1>
         <p className="mt-6 text-lg leading-relaxed">Vai trocar o piso em São José dos Pinhais, Curitiba ou região? Veja o que contar no primeiro contato, o que conferir antes de agendar e quais orientações pedir após a instalação.</p>
         <p className="mt-3 text-sm">Cenas ilustrativas. Este roteiro explica as etapas; a proposta é ajustada ao seu endereço, ao ambiente e ao material.</p>
-      </header>
+      </FeatureHero>
       <ol className="grid gap-6 md:grid-cols-2">
         {PVS_ATENDIMENTO_STEPS.map((step, index) => (
           <li className={`card !p-0 overflow-hidden flex flex-col ${step.frame === null ? 'bg-stone-100 md:justify-center' : ''}`} key={step.title}>
