@@ -174,5 +174,35 @@
       "question": "A PVS entrega e instala piso no Fanny?",
       "answer": "A PVS Decore atende Curitiba e região a partir da loja e showroom na Rua Izabel A Redentora, 1088, em São José dos Pinhais, pelo telefone (41) 3076-6240. Envie rua, número e CEP do endereço no Fanny, medidas por ambiente e fotos da base e dos armários para confirmar atendimento, disponibilidade da linha e o escopo de entrega e instalação na proposta."
     }
+  ],
+  "lindia": [
+    {
+      "question": "Qual piso aguenta melhor a rotina de lavanderia em casa na Lindóia?",
+      "answer": "Em área de serviço com tanque e máquina, compare vinílico e SPC ao laminado pela relação de cada sistema com a umidade, conforme a ficha do fabricante, e prefira rodapé de poliestireno nos trechos com respingos. Descreva onde ficam tanque, máquina e ralo para a PVS indicar o sistema e os acabamentos adequados a cada trecho na proposta."
+    },
+    {
+      "question": "A PVS entrega e instala piso na Lindóia?",
+      "answer": "A PVS Decore atende Curitiba e região a partir da loja e showroom na Rua Izabel A Redentora, 1088, em São José dos Pinhais, pelo telefone (41) 3076-6240. Envie rua, número e CEP do endereço na Lindóia, medidas por ambiente e fotos da base para confirmar atendimento, disponibilidade da linha e o escopo de entrega e instalação na proposta."
+    }
+  ],
+  "hauer": [
+    {
+      "question": "Dá para trocar o piso da loja no Hauer sem fechar o comércio?",
+      "answer": "Em muitos casos, sim, executando por trechos: sistemas clicados de laminado e SPC avançam etapa por etapa, com transições e rodapés definidos antes e a circulação de clientes preservada. O vinílico colado depende da preparação da base e da cura do adesivo indicada pelo fabricante. Informe atividade, metragem e horários de menor movimento para a PVS montar a ordem de execução na proposta."
+    },
+    {
+      "question": "A PVS entrega e instala piso no Hauer?",
+      "answer": "A PVS Decore atende Curitiba e região a partir da loja e showroom na Rua Izabel A Redentora, 1088, em São José dos Pinhais, pelo telefone (41) 3076-6240. Envie rua, número e CEP do endereço no Hauer, medidas por ambiente e fotos da base para confirmar atendimento, disponibilidade da linha e o escopo de entrega e instalação na proposta."
+    }
+  ],
+  "uberaba": [
+    {
+      "question": "Qual piso é mais prático para quarto de criança no Uberaba?",
+      "answer": "Compare o uso real do quarto: o laminado oferece visual de madeira e superfície firme para brincar; o vinílico costuma ser escolhido pela limpeza simples em caso de líquidos e pelo conforto ao pisar descalço. Nos dois casos, rodapé bem acabado, sem frestas, facilita a faxina. Informe a idade das crianças e a rotina de limpeza para a PVS indicar a linha adequada na proposta."
+    },
+    {
+      "question": "A PVS entrega e instala piso no Uberaba?",
+      "answer": "A PVS Decore atende Curitiba e região a partir da loja e showroom na Rua Izabel A Redentora, 1088, em São José dos Pinhais, pelo telefone (41) 3076-6240. Envie rua, número e CEP do endereço no Uberaba, medidas por ambiente e fotos da base para confirmar atendimento, disponibilidade da linha e o escopo de entrega e instalação na proposta."
+    }
   ]
 }
