@@ -204,5 +204,35 @@
       "question": "A PVS entrega e instala piso no Uberaba?",
       "answer": "A PVS Decore atende Curitiba e região a partir da loja e showroom na Rua Izabel A Redentora, 1088, em São José dos Pinhais, pelo telefone (41) 3076-6240. Envie rua, número e CEP do endereço no Uberaba, medidas por ambiente e fotos da base para confirmar atendimento, disponibilidade da linha e o escopo de entrega e instalação na proposta."
     }
+  ],
+  "guara": [
+    {
+      "question": "Vale trocar o piso e o rodapé na mesma reforma no Guaíra?",
+      "answer": "Costuma valer quando os rodapés já serão retirados: o piso é instalado primeiro e o rodapé novo fecha o encontro com a parede já no nível final, sem desmontar o perfil depois. Fotografe cada cômodo e informe quais paredes terão o perfil trocado para a PVS montar a proposta por ambiente, combinando cor e altura do rodapé com o padrão do piso escolhido."
+    },
+    {
+      "question": "A PVS entrega e instala piso no Guaíra?",
+      "answer": "A PVS Decore atende Curitiba e região a partir da loja e showroom na Rua Izabel A Redentora, 1088, em São José dos Pinhais, pelo telefone (41) 3076-6240. Envie rua, número e CEP do endereço no Guaíra, medidas por ambiente e fotos da base e dos rodapés atuais para confirmar atendimento, disponibilidade da linha e o escopo de entrega e instalação na proposta."
+    }
+  ],
+  "parolin": [
+    {
+      "question": "Dá para trocar o piso de um cômodo só em imóvel alugado no Parolin?",
+      "answer": "Sim, a troca pode ser planejada por cômodo. O ponto crítico é o encontro com o piso que permanece: soleira, diferença de altura e transição pedem perfil adequado, e o padrão novo deve ser comparado com amostra no local, sob a luz do ambiente. Registre na proposta qual cômodo foi trocado e qual linha foi instalada, para facilitar manutenção e a conferência na entrega do imóvel."
+    },
+    {
+      "question": "A PVS entrega e instala piso no Parolin?",
+      "answer": "A PVS Decore atende Curitiba e região a partir da loja e showroom na Rua Izabel A Redentora, 1088, em São José dos Pinhais, pelo telefone (41) 3076-6240. Envie rua, número e CEP do endereço no Parolin, medidas por ambiente e fotos da base para confirmar atendimento, disponibilidade da linha e o escopo de entrega e instalação na proposta."
+    }
+  ],
+  "vila-izabel": [
+    {
+      "question": "Dá para deixar sala e corredor com o mesmo piso, sem soleira, na Vila Izabel?",
+      "answer": "Em muitos casos, sim: a régua contínua entre sala e corredor pede base nivelada nos dois trechos, paginação alinhada a partir do ambiente maior e conferência da altura final nas portas internas, que podem precisar de ajuste. Envie fotos dos encontros atuais e informe quais ambientes serão unificados para a PVS indicar o sistema e os perfis necessários na proposta."
+    },
+    {
+      "question": "A PVS entrega e instala piso na Vila Izabel?",
+      "answer": "A PVS Decore atende Curitiba e região a partir da loja e showroom na Rua Izabel A Redentora, 1088, em São José dos Pinhais, pelo telefone (41) 3076-6240. Envie rua, número e CEP do endereço na Vila Izabel, medidas por ambiente e fotos da base para confirmar atendimento, disponibilidade da linha e o escopo de entrega e instalação na proposta."
+    }
   ]
 }
