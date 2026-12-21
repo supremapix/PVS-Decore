@@ -19,7 +19,7 @@ import FAQPage from './pages/FAQPage';
 import ScrollToTop from './components/ScrollToTop';
 
 import BrandsProducts from './pages/BrandsProducts';
-import {BlogIndex, PisoSobreCeramica, LaminadoOuVinilico, LaminadoApartamento, VinilicoCozinha, QuantoCustaTrocarPiso, PisoParaPet, PisoHomeOffice, PisoQuartoInfantil, PisoAreaServicoLavanderia, PVS_BLOG_PATH, PVS_FIRST_POST, PVS_SECOND_POST, PVS_THIRD_POST, PVS_FOURTH_POST, PVS_FIFTH_POST, PVS_SIXTH_POST, PVS_SEVENTH_POST, PVS_EIGHTH_POST, PVS_NINTH_POST} from './pages/BlogPage';
+import {BlogIndex, PisoSobreCeramica, LaminadoOuVinilico, LaminadoApartamento, VinilicoCozinha, QuantoCustaTrocarPiso, PisoParaPet, PisoHomeOffice, PisoQuartoInfantil, PisoAreaServicoLavanderia, PisoCorredorHall, PVS_BLOG_PATH, PVS_FIRST_POST, PVS_SECOND_POST, PVS_THIRD_POST, PVS_FOURTH_POST, PVS_FIFTH_POST, PVS_SIXTH_POST, PVS_SEVENTH_POST, PVS_EIGHTH_POST, PVS_NINTH_POST, PVS_TENTH_POST} from './pages/BlogPage';
 
 export function AnimatedRoutes() {
   const location = useLocation();
@@ -38,6 +38,7 @@ export function AnimatedRoutes() {
         <Route path={PVS_SEVENTH_POST} element={<PisoHomeOffice />} />
         <Route path={PVS_EIGHTH_POST} element={<PisoQuartoInfantil />} />
         <Route path={PVS_NINTH_POST} element={<PisoAreaServicoLavanderia />} />
+        <Route path={PVS_TENTH_POST} element={<PisoCorredorHall />} />
         <Route path={PVS_HISTORY_PATH} element={<FloorHistory />} />
         <Route path={PVS_LAMINATE_HISTORY_PATH} element={<FloorHistory chapter={2} />} />
         <Route path={PVS_VINYL_HISTORY_PATH} element={<FloorHistory chapter={3} />} />
