@@ -31,6 +31,14 @@
     {
       "question": "Como comparar propostas de piso para uma reforma no Portão?",
       "answer": "Compare a mesma linha, quantidade e escopo. Verifique preparação da base, retirada do revestimento quando necessária, rodapés, perfis, instalação e transporte. Se as propostas usam sistemas diferentes, peça as diferenças de execução e manutenção. O nome da localidade não determina preço, prazo ou condição do contrapiso."
+    },
+    {
+      "question": "Piso laminado ou vinílico para loja ou consultório no Portão?",
+      "answer": "Depende da indicação de uso da linha e do fluxo do ponto. Informe a atividade, o número aproximado de pessoas por dia e se há entrada direta da rua. Algumas linhas são indicadas só para residências e outras também para comércios de baixo tráfego; a PVS confirma a indicação na ficha do produto antes de montar a proposta, em vez de vender o mesmo piso para qualquer uso."
+    },
+    {
+      "question": "A PVS entrega e instala piso no Portão?",
+      "answer": "A PVS Decore atende Curitiba e região a partir da loja e showroom na Rua Izabel A Redentora, 1088, em São José dos Pinhais, pelo telefone (41) 3076-6240. Envie rua, número e CEP do endereço no Portão, medidas por ambiente e fotos da base e dos rodapés atuais para confirmar atendimento, disponibilidade e condições para o seu imóvel."
     }
   ],
   "so-jos-dos-pinhais": [
@@ -233,6 +241,26 @@
     {
       "question": "A PVS entrega e instala piso na Vila Izabel?",
       "answer": "A PVS Decore atende Curitiba e região a partir da loja e showroom na Rua Izabel A Redentora, 1088, em São José dos Pinhais, pelo telefone (41) 3076-6240. Envie rua, número e CEP do endereço na Vila Izabel, medidas por ambiente e fotos da base para confirmar atendimento, disponibilidade da linha e o escopo de entrega e instalação na proposta."
+    }
+  ],
+  "gua-verde": [
+    {
+      "question": "Qual piso faz menos barulho para o vizinho de baixo em apartamento no Água Verde?",
+      "answer": "O ruído de passos depende do sistema completo: tipo de piso, manta e base. Em geral, o vinílico tende a transmitir menos som de impacto que o laminado, e a manta indicada para o laminado muda bastante o resultado. Confirme as regras do seu condomínio e peça que a proposta identifique o sistema avaliado, sem comparar só a espessura da régua."
+    },
+    {
+      "question": "A PVS entrega e instala piso no Água Verde?",
+      "answer": "A PVS Decore atende Curitiba e região a partir da loja e showroom na Rua Izabel A Redentora, 1088, em São José dos Pinhais, pelo telefone (41) 3076-6240. Envie rua, número e CEP do endereço no Água Verde, medidas por ambiente, fotos da base e dos rodapés atuais e as regras de obra do condomínio, se for apartamento, para confirmar atendimento e condições."
+    }
+  ],
+  "seminrio": [
+    {
+      "question": "Como escolher a cor do rodapé com portas de madeira no Seminário?",
+      "answer": "Compare três caminhos com amostras encostadas na guarnição da porta: rodapé na cor da porta, na cor do piso ou branco neutro separando os dois. Veja o conjunto sob a luz do cômodo, de dia e à noite, e registre o código da cor escolhida. O rodapé de poliestireno aceita pintura, o que facilita acertar o tom; o perfil pronto deve ser conferido na amostra física."
+    },
+    {
+      "question": "A PVS entrega e instala piso no Seminário?",
+      "answer": "A PVS Decore atende Curitiba e região a partir da loja e showroom na Rua Izabel A Redentora, 1088, em São José dos Pinhais, pelo telefone (41) 3076-6240. Envie rua, número e CEP do endereço no Seminário, medidas por ambiente e fotos da base, das portas e dos rodapés atuais para confirmar atendimento, disponibilidade e condições para o seu imóvel."
     }
   ]
 }
