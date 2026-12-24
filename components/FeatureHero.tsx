@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { ChevronLeft, ChevronRight, Expand, Pause, Play, X } from 'lucide-react';
 import { ILLUSTRATIONS } from '../data/illustrations';
 import './FeatureHero.css';
+import FloorGhost from './motion/FloorGhost';
 
 export type FeatureImage = { src: string; alt: string; title: string; note: string; small?: string; wide?: number; contain?: boolean };
 export type FeatureLink = readonly [href: string, label: string];
@@ -120,7 +121,7 @@ export default function FeatureHero({images,children,links=[],label='Galeria de 
         </div>
       </figcaption>
     </figure>}
-    <div className="feature-band">
+    <div className="feature-band"><FloorGhost/>
       <div className="feature-copy">{children}</div>
       <nav aria-label="Atalhos de pisos e serviços" ref={strip} className="feature-strip"
         onMouseEnter={()=>setRailInside(true)} onMouseLeave={()=>setRailInside(false)}
