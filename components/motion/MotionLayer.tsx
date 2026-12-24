@@ -67,7 +67,10 @@ export default function MotionLayer() {
     /* elementos acompanhados durante a rolagem */
     const visible = new Set<Element>();
     const track = new IntersectionObserver(
-      (entries) => entries.forEach((e) => (e.isIntersecting ? visible.add(e.target) : visible.delete(e.target))),
+      (entries) => {
+        entries.forEach((e) => (e.isIntersecting ? visible.add(e.target) : visible.delete(e.target)));
+        request();
+      },
       { rootMargin: '15% 0px 15% 0px' },
     );
     cleanups.push(() => track.disconnect());
@@ -98,7 +101,7 @@ export default function MotionLayer() {
       const r = el.getBoundingClientRect();
       return clamp((vh * a - r.top) / (r.height + vh * (a - b)));
     };
-    const frame = () => {
+    function frame() {
       ticking = false;
       const y = scrollY;
       const max = root.scrollHeight - vh;
@@ -136,13 +139,13 @@ export default function MotionLayer() {
           h.style.setProperty('--rx', (c * 3).toFixed(2));
         }
       });
-    };
-    const request = () => {
+    }
+    function request() {
       if (!ticking) {
         ticking = true;
         requestAnimationFrame(frame);
       }
-    };
+    }
     const onResize = () => {
       vh = innerHeight;
       request();
