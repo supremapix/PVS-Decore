@@ -107,7 +107,7 @@ export default function MotionLayer() {
       visible.forEach((el) => {
         const h = el as HTMLElement;
         if (h.classList.contains('pvs-scanner')) {
-          const p = prog(h, 0.98, 0.32);
+          const p = prog(h, 1, 0.8);
           const draw = clamp(p / 0.3);
           const base = clamp((p - 0.26) / 0.3);
           const lay = clamp((p - 0.55) / 0.4);

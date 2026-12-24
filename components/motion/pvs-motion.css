@@ -57,14 +57,15 @@ animation:pvs-level 2.2s cubic-bezier(.45,.05,.25,1) .5s 1 both}
 /* ---------- topo: piso em perspectiva traçado atrás do texto ---------- */
 .feature-band{position:relative;overflow:hidden}
 .feature-band>.feature-copy,.feature-band>nav{position:relative;z-index:1}
-svg.pvs-ghost{position:absolute;right:0;bottom:0;width:min(760px,70%);height:100%;fill:none;stroke-linecap:round;pointer-events:none;z-index:0;opacity:.34;
+svg.pvs-ghost{position:absolute;right:0;bottom:0;width:min(640px,52%);height:78%;fill:none;stroke-linecap:round;pointer-events:none;z-index:0;opacity:.42;
+-webkit-mask-image:linear-gradient(90deg,transparent,#000 45%),linear-gradient(0deg,#000 55%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 45%),linear-gradient(0deg,#000 55%,transparent);mask-composite:intersect;
 transform:translateY(calc(var(--gy,0)*-1px))}
 svg.pvs-ghost .g{stroke:#b07a52;stroke-width:1.2;vector-effect:non-scaling-stroke}
-svg.pvs-ghost .l{stroke:var(--pvs-cu);stroke-width:1.8}
+svg.pvs-ghost .l{stroke:var(--pvs-cu);stroke-width:1.6}
 .mo svg.pvs-ghost [pathLength]{stroke-dasharray:1;stroke-dashoffset:1;animation:pvs-draw 2s cubic-bezier(.45,.05,.2,1) .25s forwards}
 .mo svg.pvs-ghost .s{animation-duration:1.2s}
 @keyframes pvs-draw{to{stroke-dashoffset:0}}
-@media(max-width:800px){svg.pvs-ghost{width:100%;opacity:.2}}
+@media(max-width:800px){svg.pvs-ghost{width:100%;height:55%;opacity:.26}}
 
 /* ---------- scanner da obra ---------- */
 .pvs-process-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);column-gap:clamp(24px,4vw,64px);align-items:center;margin-bottom:2.5rem}
@@ -80,7 +81,7 @@ background:radial-gradient(ellipse at 30% 0%,#34433d,transparent 70%),#18221f;bo
 .mo .pvs-scanner .sc-room [pathLength]{stroke-dasharray:1;stroke-dashoffset:calc(1 - var(--draw,1))}
 .pvs-scanner .sc-slab{opacity:calc(.25 + var(--draw,1)*.75)}
 .pvs-scanner .sc-check circle{fill:#9fe0b9;opacity:calc(var(--base,1)*.85);transition:opacity .3s}
-.pvs-scanner .sc-laser{transition:opacity .3s}
+.pvs-scanner .sc-laser{opacity:0;transition:opacity .3s}
 .pvs-scanner .sc-laser line{stroke-width:3;filter:drop-shadow(0 0 6px #ff8a4c) drop-shadow(0 0 14px #e0773a)}
 .pvs-scanner .sc-laser circle{fill:#fff;filter:drop-shadow(0 0 8px #ffb27e)}
 .pvs-scanner .sc-r polygon{stroke:#3a2716;stroke-opacity:.45;stroke-width:.6}

@@ -44,7 +44,7 @@ export default function FloorScanner({ labels = ['Ambiente', 'Base', 'Serviço']
           <linearGradient id="pvsWood1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor="#9b6c45" /><stop offset=".55" stopColor="#b5875c" /><stop offset="1" stopColor="#8e623e" /></linearGradient>
           <linearGradient id="pvsWood2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor="#dcc19c" /><stop offset=".5" stopColor="#e9d4b4" /><stop offset="1" stopColor="#cfae86" /></linearGradient>
           <linearGradient id="pvsBase" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#4a5550" /><stop offset="1" stopColor="#6c7570" /></linearGradient>
-          <linearGradient id="pvsLaser" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor="#ff8a4c" stopOpacity="0" /><stop offset=".5" stopColor="#ffd2ae" /><stop offset="1" stopColor="#ff8a4c" stopOpacity="0" /></linearGradient>
+          <linearGradient id="pvsLaser" gradientUnits="userSpaceOnUse" x1="20" y1="0" x2="580" y2="0"><stop offset="0" stopColor="#ff8a4c" stopOpacity="0" /><stop offset=".5" stopColor="#ffd2ae" /><stop offset="1" stopColor="#ff8a4c" stopOpacity="0" /></linearGradient>
         </defs>
         <g className="sc-grid">
           {Array.from({ length: 12 }, (_, i) => <path key={'v' + i} d={`M${24 + i * 50} 14 V300`} />)}
