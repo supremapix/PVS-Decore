@@ -442,5 +442,35 @@
       "question": "A PVS mede e instala piso em endereços no Butiatuvinha?",
       "answer": "Sim. A PVS atende o Butiatuvinha a partir da loja na Rua Izabel A Redentora, 1088, em São José dos Pinhais. Envie rua, número e CEP — o endereço completo confirma o atendimento e a logística. A medição define metragem, recortes, estado da base, rodapés e perfis antes da proposta fechada, e a instalação segue a indicação do fabricante da linha escolhida. Ligue (41) 3076-6240."
     }
+  ],
+  "cachoeira": [
+    {
+      "question": "Mancha de umidade no piso atual impede trocar o piso na Cachoeira?",
+      "answer": "Não impede a troca, mas muda a ordem do trabalho: antes de instalar qualquer laminado ou vinílico, é preciso identificar a origem da mancha — infiltração, vazamento ou umidade que sobe pela base — e resolver a causa. Cobrir umidade ativa com piso novo transfere o problema para o revestimento e para o rodapé. Na medição no endereço na Cachoeira, a PVS avalia o contrapiso, registra os pontos com sinal de umidade e indica o preparo necessário antes da proposta fechada. Ligue (41) 3076-6240 para agendar."
+    },
+    {
+      "question": "A PVS mede e instala piso em endereços na Cachoeira?",
+      "answer": "Sim. A PVS atende a Cachoeira a partir da loja na Rua Izabel A Redentora, 1088, em São José dos Pinhais. Envie rua, número e CEP do imóvel para confirmar o atendimento. A medição define metragem, perdas de recorte, estado da base, rodapés e perfis antes da proposta fechada, e a instalação segue a indicação do fabricante da linha escolhida."
+    }
+  ],
+  "campina-do-siqueira": [
+    {
+      "question": "Rodapé branco ou da cor do piso: o que combina mais na Campina do Siqueira?",
+      "answer": "Depende do efeito que o ambiente pede e do que já existe nele. O rodapé branco destaca o piso e combina com guarnições claras; o rodapé na cor da parede alonga o pé-direito; o amadeirado aproxima o acabamento do piso e conversa com portas de madeira. Compare amostras reais encostadas na parede do imóvel, sob a luz do ambiente, antes de decidir — foto de celular muda a cor. Na medição no endereço na Campina do Siqueira, a PVS leva as opções de rodapé junto das linhas de piso para a escolha ser do conjunto. Ligue (41) 3076-6240 para agendar."
+    },
+    {
+      "question": "A PVS mede e instala piso e rodapé em endereços na Campina do Siqueira?",
+      "answer": "Sim. A PVS atende a Campina do Siqueira a partir da loja na Rua Izabel A Redentora, 1088, em São José dos Pinhais. Envie rua, número e CEP do imóvel para confirmar o atendimento. A medição define metragem do piso, metros lineares de rodapé, cantos e encontros, estado da base e perfis antes da proposta fechada, e a instalação segue a indicação do fabricante das linhas escolhidas."
+    }
+  ],
+  "campo-comprido": [
+    {
+      "question": "Posso trocar o piso por etapas no Campo Comprido, um cômodo de cada vez?",
+      "answer": "Pode, e é uma forma comum de reformar morando no imóvel. O cuidado é planejar o conjunto desde a primeira etapa: registrar linha, padrão e lote do material, prever as transições entre o cômodo pronto e os que ainda serão trocados e guardar sobras identificadas para reparos. Cor e coleção podem mudar entre lotes, por isso a etapa seguinte parte do registro da anterior, e não só da memória. Na medição no endereço no Campo Comprido, a PVS monta a proposta por fases, com material, preparo e acabamento discriminados em cada uma. Ligue (41) 3076-6240 para agendar."
+    },
+    {
+      "question": "A PVS mede e instala piso em endereços no Campo Comprido?",
+      "answer": "Sim. A PVS atende o Campo Comprido a partir da loja na Rua Izabel A Redentora, 1088, em São José dos Pinhais. Envie rua, número e CEP do imóvel para confirmar o atendimento. A medição define metragem, perdas de recorte, estado da base, rodapés e perfis antes da proposta fechada, e a instalação segue a indicação do fabricante da linha escolhida."
+    }
   ]
 }
