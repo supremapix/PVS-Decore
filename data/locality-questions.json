@@ -21,6 +21,14 @@
     {
       "question": "Como identificar o endereço quando a consulta usa a sigla CIC?",
       "answer": "CIC é a referência histórica desta página de Cidade Industrial de Curitiba. Envie também rua, número, CEP e acesso ao imóvel. A referência municipal de regional não é um perímetro de entrega nem comprovação de filial da PVS; disponibilidade e logística são confirmadas na consulta."
+    },
+    {
+      "question": "Dá para trocar o piso do comércio na CIC sem fechar a loja?",
+      "answer": "Na maioria dos casos, dá para planejar a troca por setores: instala-se uma área por vez e o restante do comércio continua em uso, com circulação de clientes e equipe separada da frente de obra. A divisão muda a ordem de instalação e os perfis de transição entre o piso novo e o antigo, por isso ela é definida na medição, antes da proposta fechada, e não improvisada no dia. Envie rua, número e CEP do endereço na CIC para a PVS confirmar o atendimento e montar esse plano. Ligue (41) 3076-6240 para agendar."
+    },
+    {
+      "question": "A PVS mede e instala piso em endereços na CIC, em Curitiba?",
+      "answer": "Sim. A PVS atende a Cidade Industrial de Curitiba (CIC) a partir da loja na Rua Izabel A Redentora, 1088, em São José dos Pinhais. Envie rua, número e CEP do imóvel para confirmar o atendimento. A medição define metragem, perdas de recorte, estado da base, rodapés e perfis antes da proposta fechada, e a instalação segue a indicação do fabricante da linha escolhida."
     }
   ],
   "porto": [
@@ -501,6 +509,26 @@
     {
       "question": "A PVS mede e instala piso em endereços na Cascatinha?",
       "answer": "Sim. A PVS atende a Cascatinha a partir da loja na Rua Izabel A Redentora, 1088, em São José dos Pinhais. Envie rua, número e CEP do imóvel para confirmar o atendimento. A medição define metragem, perdas de recorte, estado da base, rodapés e perfis antes da proposta fechada, e a instalação segue a indicação do fabricante da linha escolhida."
+    }
+  ],
+  "caximba": [
+    {
+      "question": "Em casa térrea no Caximba, laminado ou vinílico convive melhor com a umidade do solo?",
+      "answer": "O vinílico costuma conviver melhor com a limpeza úmida e com respingos, mas nenhum dos dois deve ser instalado sobre contrapiso com umidade ativa vindo do solo: a umidade sobe, mancha o rodapé e pode estufar réguas e placas. A decisão certa vem da avaliação da base na medição — se houver umidade, ela pede correção e preparo antes do piso, qualquer que seja a linha. Com a base seca e regular confirmada no Caximba, a PVS indica o sistema adequado ao uso de cada cômodo e monta a proposta com o preparo necessário. Ligue (41) 3076-6240 para agendar."
+    },
+    {
+      "question": "A PVS mede e instala piso em endereços no Caximba?",
+      "answer": "Sim. A PVS atende o Caximba a partir da loja na Rua Izabel A Redentora, 1088, em São José dos Pinhais. Envie rua, número e CEP do imóvel para confirmar o atendimento. A medição define metragem, perdas de recorte, estado da base, rodapés e perfis antes da proposta fechada, e a instalação segue a indicação do fabricante da linha escolhida."
+    }
+  ],
+  "fazendinha": [
+    {
+      "question": "Como reduzir o barulho do piso novo para o vizinho de baixo em apartamento na Fazendinha?",
+      "answer": "O ruído de impacto se trata na composição do sistema: manta acústica adequada sob o piso clicado, base regular para a régua não trabalhar solta e rodapé instalado sem travar a dilatação do conjunto. Laminado e vinílico têm comportamentos diferentes de som, e a escolha deve considerar também as regras do condomínio e a norma de desempenho do edifício. Na medição no apartamento na Fazendinha, a PVS confere base, soleiras e alturas de porta e monta a proposta já com a manta e os perfis indicados pelo fabricante da linha. Ligue (41) 3076-6240 para agendar."
+    },
+    {
+      "question": "A PVS mede e instala piso em endereços na Fazendinha?",
+      "answer": "Sim. A PVS atende a Fazendinha a partir da loja na Rua Izabel A Redentora, 1088, em São José dos Pinhais. Envie rua, número e CEP do imóvel para confirmar o atendimento. A medição define metragem, perdas de recorte, estado da base, rodapés e perfis antes da proposta fechada, e a instalação segue a indicação do fabricante da linha escolhida."
     }
   ]
 }
