@@ -530,5 +530,35 @@
       "question": "A PVS mede e instala piso em endereços na Fazendinha?",
       "answer": "Sim. A PVS atende a Fazendinha a partir da loja na Rua Izabel A Redentora, 1088, em São José dos Pinhais. Envie rua, número e CEP do imóvel para confirmar o atendimento. A medição define metragem, perdas de recorte, estado da base, rodapés e perfis antes da proposta fechada, e a instalação segue a indicação do fabricante da linha escolhida."
     }
+  ],
+  "alto-boqueiro": [
+    {
+      "question": "Laminado ou vinílico para casa térrea com quintal no Alto Boqueirão?",
+      "answer": "Comece pela entrada que você mais usa. Se a circulação entra pelo quintal, com areia e umidade, compare a resistência da superfície à limpeza frequente e o rodapé indicado para esse trecho, além da soleira e do perfil de transição. O vinílico costuma tolerar melhor o pano úmido; o laminado pede mais cuidado com água nas juntas. A decisão final depende da linha e da base do imóvel: envie fotos da entrada e dos cômodos do endereço no Alto Boqueirão para a PVS comparar as duas opções no mesmo escopo."
+    },
+    {
+      "question": "A PVS mede e instala piso no Alto Boqueirão?",
+      "answer": "Sim. A PVS Decore atende o Alto Boqueirão, em Curitiba, a partir da loja na Rua Izabel A Redentora, 1088, em São José dos Pinhais. Envie rua, número e CEP do imóvel pelo telefone (41) 3076-6240 para confirmar o atendimento. A medição define metragem, perdas de recorte, estado da base, rodapés e perfis antes da proposta fechada."
+    }
+  ],
+  "caiu": [
+    {
+      "question": "Dá para trocar só o piso do andar de cima de um sobrado no Caiuá?",
+      "answer": "Dá para planejar por andar, desde que a escada feche a conta: o degrau de chegada, o perfil de bico e a altura final do piso novo precisam combinar com o piso que fica embaixo. A proposta deve separar os dois andares, indicar o que acontece na escada e prever a manta e o sistema conforme o manual da linha escolhida. Envie fotos da escada e dos encontros para a PVS avaliar o endereço no Caiuá antes de fechar o escopo."
+    },
+    {
+      "question": "A PVS mede e instala piso no Caiuá?",
+      "answer": "Sim. A PVS Decore atende o Caiuá, em Curitiba, a partir da loja na Rua Izabel A Redentora, 1088, em São José dos Pinhais. Envie rua, número e CEP do imóvel pelo telefone (41) 3076-6240 para confirmar o atendimento. A medição define metragem, perdas de recorte, estado da base, rodapés e perfis antes da proposta fechada."
+    }
+  ],
+  "centro-histrico": [
+    {
+      "question": "Em imóvel antigo no Centro Histórico, o piso novo pode ir sobre o revestimento existente?",
+      "answer": "Só depois de conferir a base. Em imóvel antigo, o revestimento existente pode estar solto, com desnível ou com umidade, e instalar por cima sem corrigir transfere o problema para o piso novo. A medição verifica firmeza, nível e altura final nas portas e soleiras que serão preservadas. Envie fotos de cada ambiente e das soleiras do endereço no Centro Histórico para a PVS indicar, por escrito, se a sobreposição é viável ou se a retirada entra no escopo."
+    },
+    {
+      "question": "A PVS mede e instala piso no Centro Histórico?",
+      "answer": "Sim. A PVS Decore atende o Centro Histórico, em Curitiba, a partir da loja na Rua Izabel A Redentora, 1088, em São José dos Pinhais. Envie rua, número e CEP do imóvel pelo telefone (41) 3076-6240 para confirmar o atendimento. Em imóveis antigos, informe também o que deve ser preservado — portas, soleiras e rodapés existentes — para a medição já considerar esses pontos."
+    }
   ]
 }
